@@ -1,0 +1,22 @@
+<div class="container-fluid">
+  
+      <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="navbar-brand">            
+            Sistema de Análisis de Datos - Plataforma de Visualización de Métricas
+        </div>
+        <button class="logout-btn" id="logoutBtn" (click)="logout()">            
+            Salir del Sistema
+        </button>
+    </nav>
+
+  <div class="powerbi-container">
+            <br>
+            <div class="iframe-wrapper" id="iframeWrapper">
+                <iframe id="powerbiIframe" title="SQL - online (base 2)" 
+                        src="https://app.powerbi.com/reportEmbed?reportId=0b94ece2-d5a3-43b9-96f8-a3f64390ffef&autoAuth=true" 
+                        frameborder="0" allowFullScreen="true"></iframe>
+            </div>
+        
+        </div>
+</div>
